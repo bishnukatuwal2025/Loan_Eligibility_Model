@@ -1,0 +1,245 @@
+2026-03-29 09:51:02,785 - INFO - Project execution started
+2026-03-29 09:51:02,786 - INFO - Loading data from data/credit.csv
+2026-03-29 09:51:02,791 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 09:51:02,791 - INFO - Running EDA
+2026-03-29 09:51:04,306 - INFO - EDA completed successfully
+2026-03-29 09:51:04,306 - INFO - Starting preprocessing
+2026-03-29 09:51:04,308 - INFO - Missing values handled successfully
+2026-03-29 09:51:04,315 - INFO - Preprocessing completed successfully
+2026-03-29 09:51:04,316 - INFO - Training models
+2026-03-29 09:51:04,316 - INFO - Training Logistic Regression
+2026-03-29 09:51:04,325 - INFO - Training Decision Tree
+2026-03-29 09:51:04,327 - INFO - Training Random Forest
+2026-03-29 09:51:04,412 - INFO - All models trained successfully
+2026-03-29 09:51:04,413 - INFO - Evaluating models
+2026-03-29 09:51:04,444 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 09:51:04,444 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 09:51:04,460 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 09:51:04,460 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 09:51:04,843 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 09:51:04,843 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 09:51:04,844 - INFO - Evaluation completed successfully
+2026-03-29 09:51:04,849 - INFO - Outputs saved successfully
+2026-03-29 09:51:04,855 - INFO - Best model selected: Logistic Regression
+2026-03-29 09:51:04,856 - INFO - Project execution completed successfully
+2026-03-29 09:54:32,848 - INFO - Streamlit app started
+2026-03-29 09:54:32,854 - INFO - Loading data from data/credit.csv
+2026-03-29 09:54:32,867 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 09:54:32,870 - INFO - Starting preprocessing
+2026-03-29 09:54:32,873 - INFO - Missing values handled successfully
+2026-03-29 09:54:32,883 - INFO - Preprocessing completed successfully
+2026-03-29 09:54:32,884 - INFO - Training models
+2026-03-29 09:54:32,884 - INFO - Training Logistic Regression
+2026-03-29 09:54:32,890 - INFO - Training Decision Tree
+2026-03-29 09:54:32,893 - INFO - Training Random Forest
+2026-03-29 09:54:32,976 - INFO - All models trained successfully
+2026-03-29 09:54:32,977 - INFO - Evaluating models
+2026-03-29 09:54:33,012 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 09:54:33,014 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 09:54:33,030 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 09:54:33,031 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 09:54:33,445 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 09:54:33,445 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 09:54:33,445 - INFO - Evaluation completed successfully
+2026-03-29 09:54:33,454 - INFO - Best model in Streamlit: Logistic Regression
+2026-03-29 09:54:33,456 - INFO - Streamlit app executed successfully
+2026-03-29 09:57:43,205 - INFO - App started
+2026-03-29 09:57:43,207 - INFO - Loading data from data/credit.csv
+2026-03-29 09:57:43,210 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 09:57:43,210 - INFO - Starting preprocessing
+2026-03-29 09:57:43,239 - INFO - Missing values handled successfully
+2026-03-29 09:57:43,249 - INFO - Preprocessing completed successfully
+2026-03-29 09:57:43,249 - INFO - Training models
+2026-03-29 09:57:43,250 - INFO - Training Logistic Regression
+2026-03-29 09:57:43,256 - INFO - Training Decision Tree
+2026-03-29 09:57:43,259 - INFO - Training Random Forest
+2026-03-29 09:57:43,335 - INFO - All models trained successfully
+2026-03-29 09:57:43,336 - INFO - Evaluating models
+2026-03-29 09:57:43,367 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 09:57:43,368 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 09:57:43,383 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 09:57:43,384 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 09:57:43,773 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 09:57:43,774 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 09:57:43,775 - INFO - Evaluation completed successfully
+2026-03-29 09:57:45,765 - INFO - App executed successfully
+2026-03-29 10:01:55,459 - INFO - Streamlit app started
+2026-03-29 10:01:55,460 - INFO - Loading data from data/credit.csv
+2026-03-29 10:01:55,464 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:01:55,464 - INFO - Starting preprocessing
+2026-03-29 10:01:55,467 - INFO - Missing values handled successfully
+2026-03-29 10:01:55,480 - INFO - Preprocessing completed successfully
+2026-03-29 10:01:55,480 - INFO - Training models
+2026-03-29 10:01:55,481 - INFO - Training Logistic Regression
+2026-03-29 10:01:55,488 - INFO - Training Decision Tree
+2026-03-29 10:01:55,491 - INFO - Training Random Forest
+2026-03-29 10:01:55,572 - INFO - All models trained successfully
+2026-03-29 10:01:55,572 - INFO - Evaluating models
+2026-03-29 10:01:55,606 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:01:55,606 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:01:55,622 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:01:55,622 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:01:56,023 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:01:56,023 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:01:56,024 - INFO - Evaluation completed successfully
+2026-03-29 10:01:58,073 - INFO - Streamlit app executed successfully
+2026-03-29 10:10:39,053 - INFO - Streamlit app started
+2026-03-29 10:10:39,054 - INFO - Loading data from data/credit.csv
+2026-03-29 10:10:39,057 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:10:39,057 - INFO - Starting preprocessing
+2026-03-29 10:10:39,059 - INFO - Missing values handled successfully
+2026-03-29 10:10:39,066 - INFO - Preprocessing completed successfully
+2026-03-29 10:10:39,067 - INFO - Training models
+2026-03-29 10:10:39,067 - INFO - Training Logistic Regression
+2026-03-29 10:10:39,076 - INFO - Training Decision Tree
+2026-03-29 10:10:39,080 - INFO - Training Random Forest
+2026-03-29 10:10:39,156 - INFO - All models trained successfully
+2026-03-29 10:10:39,157 - INFO - Evaluating models
+2026-03-29 10:10:39,193 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:10:39,194 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:10:39,211 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:10:39,214 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:10:39,606 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:10:39,607 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:10:39,608 - INFO - Evaluation completed successfully
+2026-03-29 10:10:41,708 - INFO - Streamlit app executed successfully
+2026-03-29 10:13:13,619 - INFO - Streamlit app started
+2026-03-29 10:13:13,619 - INFO - Loading data from data/credit.csv
+2026-03-29 10:13:13,624 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:13:13,624 - INFO - Starting preprocessing
+2026-03-29 10:13:13,628 - INFO - Missing values handled successfully
+2026-03-29 10:13:13,639 - INFO - Preprocessing completed successfully
+2026-03-29 10:13:13,639 - INFO - Training models
+2026-03-29 10:13:13,639 - INFO - Training Logistic Regression
+2026-03-29 10:13:13,652 - INFO - Training Decision Tree
+2026-03-29 10:13:13,655 - INFO - Training Random Forest
+2026-03-29 10:13:13,841 - INFO - All models trained successfully
+2026-03-29 10:13:13,841 - INFO - Evaluating models
+2026-03-29 10:13:13,903 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:13:13,903 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:13:13,930 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:13:13,931 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:13:14,546 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:13:14,546 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:13:14,547 - INFO - Evaluation completed successfully
+2026-03-29 10:13:16,347 - INFO - Streamlit app executed successfully
+2026-03-29 10:15:30,959 - INFO - Streamlit app started
+2026-03-29 10:15:30,961 - INFO - Loading data from data/credit.csv
+2026-03-29 10:15:30,966 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:15:30,966 - INFO - Starting preprocessing
+2026-03-29 10:15:30,969 - INFO - Missing values handled successfully
+2026-03-29 10:15:30,981 - INFO - Preprocessing completed successfully
+2026-03-29 10:15:30,983 - INFO - Training models
+2026-03-29 10:15:30,983 - INFO - Training Logistic Regression
+2026-03-29 10:15:31,016 - INFO - Training Decision Tree
+2026-03-29 10:15:31,024 - INFO - Training Random Forest
+2026-03-29 10:15:31,201 - INFO - All models trained successfully
+2026-03-29 10:15:31,201 - INFO - Evaluating models
+2026-03-29 10:15:31,246 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:15:31,247 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:15:31,270 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:15:31,271 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:15:31,842 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:15:31,842 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:15:31,843 - INFO - Evaluation completed successfully
+2026-03-29 10:15:33,733 - INFO - Streamlit app executed successfully
+2026-03-29 10:15:44,901 - INFO - Streamlit app started
+2026-03-29 10:15:44,901 - INFO - Loading data from data/credit.csv
+2026-03-29 10:15:44,904 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:15:44,904 - INFO - Starting preprocessing
+2026-03-29 10:15:44,906 - INFO - Missing values handled successfully
+2026-03-29 10:15:44,920 - INFO - Preprocessing completed successfully
+2026-03-29 10:15:44,921 - INFO - Training models
+2026-03-29 10:15:44,921 - INFO - Training Logistic Regression
+2026-03-29 10:15:44,954 - INFO - Training Decision Tree
+2026-03-29 10:15:44,961 - INFO - Training Random Forest
+2026-03-29 10:15:45,168 - INFO - All models trained successfully
+2026-03-29 10:15:45,169 - INFO - Evaluating models
+2026-03-29 10:15:45,222 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:15:45,222 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:15:45,245 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:15:45,245 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:15:45,931 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:15:45,931 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:15:45,932 - INFO - Evaluation completed successfully
+2026-03-29 10:15:47,877 - INFO - Streamlit app executed successfully
+2026-03-29 10:15:49,441 - INFO - Streamlit app started
+2026-03-29 10:15:49,442 - INFO - Loading data from data/credit.csv
+2026-03-29 10:15:49,447 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:15:49,447 - INFO - Starting preprocessing
+2026-03-29 10:15:49,452 - INFO - Missing values handled successfully
+2026-03-29 10:15:49,464 - INFO - Preprocessing completed successfully
+2026-03-29 10:15:49,465 - INFO - Training models
+2026-03-29 10:15:49,465 - INFO - Training Logistic Regression
+2026-03-29 10:15:49,476 - INFO - Training Decision Tree
+2026-03-29 10:15:49,479 - INFO - Training Random Forest
+2026-03-29 10:15:49,672 - INFO - All models trained successfully
+2026-03-29 10:15:49,672 - INFO - Evaluating models
+2026-03-29 10:15:49,723 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:15:49,724 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:15:49,746 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:15:49,746 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:15:50,306 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:15:50,307 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:15:50,307 - INFO - Evaluation completed successfully
+2026-03-29 10:15:52,116 - INFO - Streamlit app executed successfully
+2026-03-29 10:15:58,656 - INFO - Streamlit app started
+2026-03-29 10:15:58,656 - INFO - Loading data from data/credit.csv
+2026-03-29 10:15:58,659 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:15:58,659 - INFO - Starting preprocessing
+2026-03-29 10:15:58,661 - INFO - Missing values handled successfully
+2026-03-29 10:15:58,673 - INFO - Preprocessing completed successfully
+2026-03-29 10:15:58,674 - INFO - Training models
+2026-03-29 10:15:58,675 - INFO - Training Logistic Regression
+2026-03-29 10:15:58,687 - INFO - Training Decision Tree
+2026-03-29 10:15:58,691 - INFO - Training Random Forest
+2026-03-29 10:15:58,866 - INFO - All models trained successfully
+2026-03-29 10:15:58,867 - INFO - Evaluating models
+2026-03-29 10:15:58,910 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:15:58,911 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:15:58,936 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:15:58,936 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:15:59,521 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:15:59,521 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:15:59,522 - INFO - Evaluation completed successfully
+2026-03-29 10:16:01,540 - INFO - Streamlit app executed successfully
+2026-03-29 10:17:33,823 - INFO - Streamlit app started
+2026-03-29 10:17:33,824 - INFO - Loading data from data/credit.csv
+2026-03-29 10:17:33,828 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 10:17:33,828 - INFO - Starting preprocessing
+2026-03-29 10:17:33,830 - INFO - Missing values handled successfully
+2026-03-29 10:17:33,840 - INFO - Preprocessing completed successfully
+2026-03-29 10:17:33,842 - INFO - Training models
+2026-03-29 10:17:33,842 - INFO - Training Logistic Regression
+2026-03-29 10:17:33,848 - INFO - Training Decision Tree
+2026-03-29 10:17:33,851 - INFO - Training Random Forest
+2026-03-29 10:17:33,936 - INFO - All models trained successfully
+2026-03-29 10:17:33,937 - INFO - Evaluating models
+2026-03-29 10:17:33,973 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 10:17:33,976 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 10:17:33,995 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 10:17:33,997 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 10:17:34,470 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 10:17:34,470 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 10:17:34,471 - INFO - Evaluation completed successfully
+2026-03-29 10:17:36,155 - INFO - Streamlit app executed successfully
+2026-03-29 11:51:37,005 - INFO - Streamlit app started
+2026-03-29 11:51:37,006 - INFO - Loading data from data/credit.csv
+2026-03-29 11:51:37,010 - INFO - Data loaded successfully. Shape: (614, 13)
+2026-03-29 11:51:37,011 - INFO - Starting preprocessing
+2026-03-29 11:51:37,015 - INFO - Missing values handled successfully
+2026-03-29 11:51:37,023 - INFO - Preprocessing completed successfully
+2026-03-29 11:51:37,024 - INFO - Training models
+2026-03-29 11:51:37,025 - INFO - Training Logistic Regression
+2026-03-29 11:51:37,030 - INFO - Training Decision Tree
+2026-03-29 11:51:37,033 - INFO - Training Random Forest
+2026-03-29 11:51:37,113 - INFO - All models trained successfully
+2026-03-29 11:51:37,114 - INFO - Evaluating models
+2026-03-29 11:51:37,148 - INFO - Logistic Regression Accuracy: 0.8537
+2026-03-29 11:51:37,148 - INFO - Logistic Regression CV Mean Accuracy: 0.7983
+2026-03-29 11:51:37,165 - INFO - Decision Tree Accuracy: 0.7561
+2026-03-29 11:51:37,165 - INFO - Decision Tree CV Mean Accuracy: 0.7026
+2026-03-29 11:51:37,555 - INFO - Random Forest Accuracy: 0.8211
+2026-03-29 11:51:37,556 - INFO - Random Forest CV Mean Accuracy: 0.7698
+2026-03-29 11:51:37,556 - INFO - Evaluation completed successfully
+2026-03-29 11:51:39,474 - INFO - Streamlit app executed successfully
